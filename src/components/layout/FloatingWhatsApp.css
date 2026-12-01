@@ -1,0 +1,36 @@
+.floating-wa {
+  position: fixed;
+  right: 1.25rem;
+  bottom: 1.25rem;
+  z-index: 850;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.8rem 1.2rem;
+  border-radius: 999px;
+  background-color: var(--color-heritage-green);
+  color: var(--color-ivory);
+  border: 1px solid var(--color-antique-gold);
+  box-shadow: var(--shadow-elevated);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  transition:
+    transform var(--duration-fast) var(--ease-editorial),
+    background-color var(--duration-fast) ease;
+}
+
+.floating-wa:hover {
+  transform: translateY(-2px);
+  background-color: var(--color-heritage-green-mid);
+}
+
+@media (max-width: 640px) {
+  .floating-wa__text {
+    display: none;
+  }
+
+  .floating-wa {
+    padding: 0.9rem;
+  }
+}

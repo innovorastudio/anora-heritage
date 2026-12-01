@@ -1,0 +1,171 @@
+.hero {
+  position: relative;
+  min-height: clamp(600px, 90vh, 880px);
+  display: flex;
+  align-items: flex-end;
+  padding-top: calc(var(--nav-height) + 3rem);
+  padding-bottom: clamp(3.5rem, 7vw, 6rem);
+  background-color: var(--color-heritage-green);
+  color: var(--color-ivory);
+  overflow: hidden;
+}
+
+.hero__backdrop {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+}
+
+.hero__backdrop .property-image {
+  height: 100%;
+  aspect-ratio: auto !important;
+  border: 0;
+  border-radius: 0;
+}
+
+.home-rooms-preview {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin-top: 2.25rem;
+}
+
+@media (max-width: 700px) {
+  .home-rooms-preview {
+    grid-template-columns: 1fr;
+  }
+}
+
+.hero__scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(
+    to top,
+    rgba(24, 38, 29, 0.92) 0%,
+    rgba(24, 38, 29, 0.62) 48%,
+    rgba(24, 38, 29, 0.35) 100%
+  );
+}
+
+.hero__content {
+  position: relative;
+  z-index: 2;
+  max-width: 740px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.35rem;
+}
+
+.hero__title {
+  font-size: var(--text-hero);
+  font-weight: 500;
+  line-height: 1.04;
+  color: var(--color-ivory);
+}
+
+.hero__subtitle {
+  font-size: clamp(1.05rem, 1.45vw, 1.25rem);
+  line-height: 1.7;
+  color: rgba(251, 248, 241, 0.88);
+  max-width: 54ch;
+}
+
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-top: 0.35rem;
+}
+
+/* Highlights Strip */
+.highlights-strip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.75rem;
+}
+
+.highlight-card {
+  padding: 1.75rem;
+  background-color: var(--color-ivory);
+  border: 1px solid var(--color-ivory-border);
+  border-top: 2px solid var(--color-antique-gold);
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.highlight-card__icon {
+  color: var(--color-terracotta);
+}
+
+.highlight-card__title {
+  font-size: 1.45rem;
+}
+
+.highlight-card__text {
+  font-size: var(--text-sm);
+  color: var(--color-wood-mid);
+}
+
+/* Room Options Band */
+.options-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.5rem;
+  margin-top: 2.5rem;
+}
+
+.option-card {
+  padding: 1.75rem;
+  background-color: var(--color-ivory-deep);
+  border: 1px solid var(--color-ivory-border);
+  border-radius: var(--radius-xs);
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.option-card__tag {
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-antique-gold-dark);
+}
+
+.option-card__title {
+  font-size: 1.5rem;
+}
+
+.option-card__desc {
+  font-size: var(--text-sm);
+  color: var(--color-wood-mid);
+  flex: 1;
+}
+
+/* Direct Reservation CTA Band */
+.cta-band {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 0.8fr);
+  gap: clamp(2rem, 4vw, 4rem);
+  align-items: center;
+  padding: clamp(2rem, 4vw, 3.5rem);
+  background-color: var(--color-ivory-deep);
+  border: 1px solid var(--color-ivory-border);
+  border-radius: var(--radius-xs);
+}
+
+.cta-band__actions {
+  display: flex;
+  flex-direction: column;
+  gap: 1.15rem;
+}
+
+@media (max-width: 960px) {
+  .highlights-strip,
+  .options-grid,
+  .cta-band {
+    grid-template-columns: 1fr;
+  }
+}

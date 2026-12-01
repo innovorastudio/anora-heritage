@@ -1,0 +1,59 @@
+:root {
+  /* Palette: Warm Ivory, Terracotta, Heritage Green, Wood Brown, Antique Gold */
+  --color-ivory: #fbf8f1;
+  --color-ivory-deep: #f3ede0;
+  --color-ivory-border: #e3d9c6;
+
+  --color-terracotta: #b5533c;
+  --color-terracotta-dark: #963f2b;
+  --color-terracotta-soft: rgba(181, 83, 60, 0.1);
+
+  --color-heritage-green: #233d2e;
+  --color-heritage-green-mid: #325340;
+  --color-heritage-green-tint: #ebf0ec;
+
+  --color-wood-brown: #3a241c;
+  --color-wood-mid: #63483d;
+  --color-wood-muted: #866b5f;
+
+  --color-antique-gold: #c49a45;
+  --color-antique-gold-dark: #9e792d;
+  --color-antique-gold-soft: rgba(196, 154, 69, 0.22);
+
+  --color-white: #ffffff;
+  --color-whatsapp: #235c3e;
+  --color-whatsapp-hover: #1a472f;
+
+  /* Typography */
+  --font-serif: 'Cormorant Garamond', Georgia, 'Times New Roman', serif;
+  --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.35rem;
+  --text-2xl: clamp(1.75rem, 2.5vw, 2.35rem);
+  --text-3xl: clamp(2.15rem, 3.6vw, 3.15rem);
+  --text-hero: clamp(2.65rem, 5.2vw, 4.5rem);
+
+  /* Layout & Spacing */
+  --container-max: 1220px;
+  --container-narrow: 860px;
+  --section-pad-y: clamp(4rem, 7vw, 6.75rem);
+  --gutter: clamp(1.25rem, 4vw, 2.5rem);
+  --nav-height: 88px;
+
+  /* Radii & Shadows */
+  --radius-xs: 2px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --shadow-subtle: 0 10px 30px rgba(58, 36, 28, 0.06);
+  --shadow-elevated: 0 22px 48px rgba(35, 61, 46, 0.14);
+
+  /* Transitions */
+  --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 220ms;
+  --duration-base: 420ms;
+  --duration-slow: 750ms;
+}

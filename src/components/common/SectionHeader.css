@@ -1,0 +1,32 @@
+.section-header {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  max-width: 680px;
+}
+
+.section-header--center {
+  margin-inline: auto;
+  text-align: center;
+  align-items: center;
+}
+
+.section-header__title {
+  font-size: var(--text-3xl);
+}
+
+.section-header__rule {
+  width: 56px;
+  height: 1px;
+  background-color: var(--color-antique-gold);
+}
+
+.section-header__lead {
+  font-size: var(--text-lg);
+  line-height: 1.72;
+  color: var(--color-wood-mid);
+}
+
+.section--green .section-header__lead {
+  color: rgba(251, 248, 241, 0.85);
+}
